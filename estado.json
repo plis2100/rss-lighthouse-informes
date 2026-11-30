@@ -1,17 +1,39 @@
 {
-  "actualizado": "2026-11-30T08:08:15.005433+00:00",
+  "actualizado": "2026-11-30T21:23:31.626473+00:00",
   "cantidad": 500,
   "informes": [
     {
-      "id": "5487251a4db4157ccd2a50fafc6b0e9bc0515773d7015f1cedf0aa862d17f0a7",
-      "titulo": "Lighthouse: Adolfo Domínguez Resultados 6m 2026",
+      "id": "422643089eda5dacbf6ebe8f8d7581802d293a24eb7376cf61d00a3d93ae816e",
+      "titulo": "Lighthouse: Ezentis Informe concursal de Atelco Field Factory",
       "empresa": "Lighthouse",
+      "asunto": "Ezentis Informe concursal de Atelco Field Factory",
+      "fecha": "30/11/2026",
+      "fecha_iso": "2026-11-30T09:00:00+00:00",
+      "paginas": "10",
+      "url": "https://institutodeanalistas.com/wp-content/uploads/eze_20261130_1.pdf",
+      "descripcion": "<p><strong>Empresa:</strong> Lighthouse</p><p><strong>Fecha:</strong> 30/11/2026</p><p><strong>Informe:</strong> Ezentis Informe concursal de Atelco Field Factory</p><p><strong>Número de páginas:</strong> 10</p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/eze_20261130_1.pdf\">PDF en español</a></p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/eze_20261130_2.pdf\">PDF en inglés</a></p>"
+    },
+    {
+      "id": "84bcb874ac05f6f0c748e7d25944122c8f51e3135dd070e378b0ac9f65c34e83",
+      "titulo": "Ezentis: Informe concursal de Atelco Field Factory",
+      "empresa": "Ezentis",
+      "asunto": "Informe concursal de Atelco Field Factory",
+      "fecha": "30/11/2026",
+      "fecha_iso": "2026-11-30T09:00:00+00:00",
+      "paginas": "10",
+      "url": "https://institutodeanalistas.com/wp-content/uploads/eze_20261130_1.pdf",
+      "descripcion": "<p><strong>Empresa:</strong> Ezentis</p><p><strong>Fecha:</strong> 30/11/2026</p><p><strong>Informe:</strong> Informe concursal de Atelco Field Factory</p><p><strong>Número de páginas:</strong> 10</p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/eze_20261130_1.pdf\">PDF en español</a></p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/eze_20261130_2.pdf\">PDF en inglés</a></p>"
+    },
+    {
+      "id": "bf928dc6cdabb6593f0c16f605e303ef81fab6dad2176ce9e0719caee11bd5ce",
+      "titulo": "Ezentis: Adolfo Domínguez Resultados 6m 2026",
+      "empresa": "Ezentis",
       "asunto": "Adolfo Domínguez Resultados 6m 2026",
       "fecha": "19/11/2026",
       "fecha_iso": "2026-11-19T09:00:00+00:00",
       "paginas": "11",
       "url": "https://institutodeanalistas.com/wp-content/uploads/adz_20261119_1.pdf",
-      "descripcion": "<p><strong>Empresa:</strong> Lighthouse</p><p><strong>Fecha:</strong> 19/11/2026</p><p><strong>Informe:</strong> Adolfo Domínguez Resultados 6m 2026</p><p><strong>Número de páginas:</strong> 11</p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/adz_20261119_1.pdf\">PDF en español</a></p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/adz_20261119_2.pdf\">PDF en inglés</a></p>"
+      "descripcion": "<p><strong>Empresa:</strong> Ezentis</p><p><strong>Fecha:</strong> 19/11/2026</p><p><strong>Informe:</strong> Adolfo Domínguez Resultados 6m 2026</p><p><strong>Número de páginas:</strong> 11</p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/adz_20261119_1.pdf\">PDF en español</a></p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/adz_20261119_2.pdf\">PDF en inglés</a></p>"
     },
     {
       "id": "64199111378ba224515bdc5fcf0d6a1f4766c71148e13da5b28717287794ec77",
@@ -45,6 +67,17 @@
       "paginas": "11",
       "url": "https://institutodeanalistas.com/wp-content/uploads/sqrl_20261119_1.pdf",
       "descripcion": "<p><strong>Empresa:</strong> Squirrel Media</p><p><strong>Fecha:</strong> 19/11/2026</p><p><strong>Informe:</strong> Resultados 9m 2026 – Bajamos estimaciones</p><p><strong>Número de páginas:</strong> 11</p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/sqrl_20261119_1.pdf\">PDF en español</a></p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/sqrl_20261119_2.pdf\">PDF en inglés</a></p>"
+    },
+    {
+      "id": "5487251a4db4157ccd2a50fafc6b0e9bc0515773d7015f1cedf0aa862d17f0a7",
+      "titulo": "Lighthouse: Adolfo Domínguez Resultados 6m 2026",
+      "empresa": "Lighthouse",
+      "asunto": "Adolfo Domínguez Resultados 6m 2026",
+      "fecha": "19/11/2026",
+      "fecha_iso": "2026-11-19T09:00:00+00:00",
+      "paginas": "11",
+      "url": "https://institutodeanalistas.com/wp-content/uploads/adz_20261119_1.pdf",
+      "descripcion": "<p><strong>Empresa:</strong> Lighthouse</p><p><strong>Fecha:</strong> 19/11/2026</p><p><strong>Informe:</strong> Adolfo Domínguez Resultados 6m 2026</p><p><strong>Número de páginas:</strong> 11</p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/adz_20261119_1.pdf\">PDF en español</a></p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/adz_20261119_2.pdf\">PDF en inglés</a></p>"
     },
     {
       "id": "b9e221fd7fc605619336271066455628284e6f90cbfdc5619b29ea6b831c946c",
@@ -5468,39 +5501,6 @@
       "paginas": "11",
       "url": "https://institutodeanalistas.com/wp-content/uploads/cev_20241105_1.pdf",
       "descripcion": "<p><strong>Empresa:</strong> Libertas 7</p><p><strong>Fecha:</strong> 05/11/2024</p><p><strong>Informe:</strong> Cevasa Resultados 9m 2024 – Subimos estimaciones</p><p><strong>Número de páginas:</strong> 11</p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/cev_20241105_1.pdf\">PDF en español</a></p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/cev_20241105_2.pdf\">PDF en inglés</a></p>"
-    },
-    {
-      "id": "3f9ee8a06d9ddd9e002f141a7b8dd51ef4c445c62796f489f3714d8dce78e432",
-      "titulo": "Cevasa: Resultados 9m 2024 – Subimos estimaciones",
-      "empresa": "Cevasa",
-      "asunto": "Resultados 9m 2024 – Subimos estimaciones",
-      "fecha": "05/11/2024",
-      "fecha_iso": "2024-11-05T09:00:00+00:00",
-      "paginas": "11",
-      "url": "https://institutodeanalistas.com/wp-content/uploads/cev_20241105_1.pdf",
-      "descripcion": "<p><strong>Empresa:</strong> Cevasa</p><p><strong>Fecha:</strong> 05/11/2024</p><p><strong>Informe:</strong> Resultados 9m 2024 – Subimos estimaciones</p><p><strong>Número de páginas:</strong> 11</p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/cev_20241105_1.pdf\">PDF en español</a></p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/cev_20241105_2.pdf\">PDF en inglés</a></p>"
-    },
-    {
-      "id": "5a937395d5327dc4f6e3d6f442d3aef32ead0761af149d8165c0b055f62a23ec",
-      "titulo": "Cevasa: Clerhp Estructuras Resultados 6m 2024",
-      "empresa": "Cevasa",
-      "asunto": "Clerhp Estructuras Resultados 6m 2024",
-      "fecha": "05/11/2024",
-      "fecha_iso": "2024-11-05T09:00:00+00:00",
-      "paginas": "6",
-      "url": "https://institutodeanalistas.com/wp-content/uploads/clr_20241105_1.pdf",
-      "descripcion": "<p><strong>Empresa:</strong> Cevasa</p><p><strong>Fecha:</strong> 05/11/2024</p><p><strong>Informe:</strong> Clerhp Estructuras Resultados 6m 2024</p><p><strong>Número de páginas:</strong> 6</p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/clr_20241105_1.pdf\">PDF en español</a></p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/clr_20241105_2.pdf\">PDF en inglés</a></p>"
-    },
-    {
-      "id": "4c7dd4f799181c515613c3864f91c51283b732de6ef9c5aaa9ecfe2eeff80cf4",
-      "titulo": "Clerhp Estructuras: Resultados 6m 2024",
-      "empresa": "Clerhp Estructuras",
-      "asunto": "Resultados 6m 2024",
-      "fecha": "05/11/2024",
-      "fecha_iso": "2024-11-05T09:00:00+00:00",
-      "paginas": "6",
-      "url": "https://institutodeanalistas.com/wp-content/uploads/clr_20241105_1.pdf",
-      "descripcion": "<p><strong>Empresa:</strong> Clerhp Estructuras</p><p><strong>Fecha:</strong> 05/11/2024</p><p><strong>Informe:</strong> Resultados 6m 2024</p><p><strong>Número de páginas:</strong> 6</p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/clr_20241105_1.pdf\">PDF en español</a></p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/clr_20241105_2.pdf\">PDF en inglés</a></p>"
     }
   ]
 }
