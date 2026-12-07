@@ -1,17 +1,39 @@
 {
-  "actualizado": "2026-12-04T16:56:43.566493+00:00",
+  "actualizado": "2026-12-07T07:58:32.690290+00:00",
   "cantidad": 500,
   "informes": [
     {
-      "id": "cb6bcd72bcf0a6e3657ed0f5fb01b83302f3f31bbf2ff21d8717360b8325207d",
-      "titulo": "Lighthouse: Amper Compra con Hyperion el 80% de ART",
+      "id": "0019514703c91748bf3e266b95084fa6801867a6f3308444cff793c42f89f56a",
+      "titulo": "Lighthouse: Redegal Nota de actualización",
       "empresa": "Lighthouse",
+      "asunto": "Redegal Nota de actualización",
+      "fecha": "04/12/2026",
+      "fecha_iso": "2026-12-04T09:00:00+00:00",
+      "paginas": "12",
+      "url": "https://institutodeanalistas.com/wp-content/uploads/rdg_20261204_1.pdf",
+      "descripcion": "<p><strong>Empresa:</strong> Lighthouse</p><p><strong>Fecha:</strong> 04/12/2026</p><p><strong>Informe:</strong> Redegal Nota de actualización</p><p><strong>Número de páginas:</strong> 12</p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/rdg_20261204_1.pdf\">PDF en español</a></p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/rdg_20261204_2.pdf\">PDF en inglés</a></p>"
+    },
+    {
+      "id": "1c45a792b03aa2d64201d6c29e2b1383b15350f160b5a1d68e45195008f38e89",
+      "titulo": "Redegal: Nota de actualización",
+      "empresa": "Redegal",
+      "asunto": "Nota de actualización",
+      "fecha": "04/12/2026",
+      "fecha_iso": "2026-12-04T09:00:00+00:00",
+      "paginas": "12",
+      "url": "https://institutodeanalistas.com/wp-content/uploads/rdg_20261204_1.pdf",
+      "descripcion": "<p><strong>Empresa:</strong> Redegal</p><p><strong>Fecha:</strong> 04/12/2026</p><p><strong>Informe:</strong> Nota de actualización</p><p><strong>Número de páginas:</strong> 12</p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/rdg_20261204_1.pdf\">PDF en español</a></p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/rdg_20261204_2.pdf\">PDF en inglés</a></p>"
+    },
+    {
+      "id": "11ddfd0afcfd9deb3850ab93df297c39541388d8726c849ef989b6e1f59d12b6",
+      "titulo": "Redegal: Amper Compra con Hyperion el 80% de ART",
+      "empresa": "Redegal",
       "asunto": "Amper Compra con Hyperion el 80% de ART",
       "fecha": "03/12/2026",
       "fecha_iso": "2026-12-03T09:00:00+00:00",
       "paginas": "10",
       "url": "https://institutodeanalistas.com/wp-content/uploads/amp_20261203_1.pdf",
-      "descripcion": "<p><strong>Empresa:</strong> Lighthouse</p><p><strong>Fecha:</strong> 03/12/2026</p><p><strong>Informe:</strong> Amper Compra con Hyperion el 80% de ART</p><p><strong>Número de páginas:</strong> 10</p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/amp_20261203_1.pdf\">PDF en español</a></p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/amp_20261203_2.pdf\">PDF en inglés</a></p>"
+      "descripcion": "<p><strong>Empresa:</strong> Redegal</p><p><strong>Fecha:</strong> 03/12/2026</p><p><strong>Informe:</strong> Amper Compra con Hyperion el 80% de ART</p><p><strong>Número de páginas:</strong> 10</p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/amp_20261203_1.pdf\">PDF en español</a></p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/amp_20261203_2.pdf\">PDF en inglés</a></p>"
     },
     {
       "id": "87a8017731b1e8d02725bae23377e9fd900bf49610c2efc838f6e5a5d17da009",
@@ -23,6 +45,17 @@
       "paginas": "10",
       "url": "https://institutodeanalistas.com/wp-content/uploads/amp_20261203_1.pdf",
       "descripcion": "<p><strong>Empresa:</strong> Amper</p><p><strong>Fecha:</strong> 03/12/2026</p><p><strong>Informe:</strong> Compra con Hyperion el 80% de ART</p><p><strong>Número de páginas:</strong> 10</p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/amp_20261203_1.pdf\">PDF en español</a></p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/amp_20261203_2.pdf\">PDF en inglés</a></p>"
+    },
+    {
+      "id": "cb6bcd72bcf0a6e3657ed0f5fb01b83302f3f31bbf2ff21d8717360b8325207d",
+      "titulo": "Lighthouse: Amper Compra con Hyperion el 80% de ART",
+      "empresa": "Lighthouse",
+      "asunto": "Amper Compra con Hyperion el 80% de ART",
+      "fecha": "03/12/2026",
+      "fecha_iso": "2026-12-03T09:00:00+00:00",
+      "paginas": "10",
+      "url": "https://institutodeanalistas.com/wp-content/uploads/amp_20261203_1.pdf",
+      "descripcion": "<p><strong>Empresa:</strong> Lighthouse</p><p><strong>Fecha:</strong> 03/12/2026</p><p><strong>Informe:</strong> Amper Compra con Hyperion el 80% de ART</p><p><strong>Número de páginas:</strong> 10</p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/amp_20261203_1.pdf\">PDF en español</a></p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/amp_20261203_2.pdf\">PDF en inglés</a></p>"
     },
     {
       "id": "2eef8869162b93f1259d816b8f69403878c5a62bf07add76a2a26f6d8734b3e9",
@@ -5468,39 +5501,6 @@
       "paginas": "5",
       "url": "https://institutodeanalistas.com/wp-content/uploads/ecr_20241107_1.pdf",
       "descripcion": "<p><strong>Empresa:</strong> Cuatroochenta</p><p><strong>Fecha:</strong> 07/11/2024</p><p><strong>Informe:</strong> Ercros Resultados 9m 2024</p><p><strong>Número de páginas:</strong> 5</p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/ecr_20241107_1.pdf\">PDF en español</a></p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/ecr_20241107_2.pdf\">PDF en inglés</a></p>"
-    },
-    {
-      "id": "05359d90d0010b2b16c38aeb7d8eb55cdaadd11a26df9439cf09356c9380c6a6",
-      "titulo": "Ercros: Resultados 9m 2024",
-      "empresa": "Ercros",
-      "asunto": "Resultados 9m 2024",
-      "fecha": "07/11/2024",
-      "fecha_iso": "2024-11-07T09:00:00+00:00",
-      "paginas": "5",
-      "url": "https://institutodeanalistas.com/wp-content/uploads/ecr_20241107_1.pdf",
-      "descripcion": "<p><strong>Empresa:</strong> Ercros</p><p><strong>Fecha:</strong> 07/11/2024</p><p><strong>Informe:</strong> Resultados 9m 2024</p><p><strong>Número de páginas:</strong> 5</p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/ecr_20241107_1.pdf\">PDF en español</a></p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/ecr_20241107_2.pdf\">PDF en inglés</a></p>"
-    },
-    {
-      "id": "48654bade949f52ddf1e1ae7fa656bae171ff714c2cbff7f08837c1de513e77f",
-      "titulo": "Ercros: Desa Resultados 9m 2024",
-      "empresa": "Ercros",
-      "asunto": "Desa Resultados 9m 2024",
-      "fecha": "06/11/2024",
-      "fecha_iso": "2024-11-06T09:00:00+00:00",
-      "paginas": "11",
-      "url": "https://institutodeanalistas.com/wp-content/uploads/desa_20241106_1.pdf",
-      "descripcion": "<p><strong>Empresa:</strong> Ercros</p><p><strong>Fecha:</strong> 06/11/2024</p><p><strong>Informe:</strong> Desa Resultados 9m 2024</p><p><strong>Número de páginas:</strong> 11</p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/desa_20241106_1.pdf\">PDF en español</a></p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/desa_20241106_2.pdf\">PDF en inglés</a></p>"
-    },
-    {
-      "id": "1eb399766ee1e2bf5f617d84710e110597c8fecedc336d7c6fd8714d7debae0f",
-      "titulo": "Desa: Resultados 9m 2024",
-      "empresa": "Desa",
-      "asunto": "Resultados 9m 2024",
-      "fecha": "06/11/2024",
-      "fecha_iso": "2024-11-06T09:00:00+00:00",
-      "paginas": "11",
-      "url": "https://institutodeanalistas.com/wp-content/uploads/desa_20241106_1.pdf",
-      "descripcion": "<p><strong>Empresa:</strong> Desa</p><p><strong>Fecha:</strong> 06/11/2024</p><p><strong>Informe:</strong> Resultados 9m 2024</p><p><strong>Número de páginas:</strong> 11</p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/desa_20241106_1.pdf\">PDF en español</a></p><p><a href=\"https://institutodeanalistas.com/wp-content/uploads/desa_20241106_2.pdf\">PDF en inglés</a></p>"
     }
   ]
 }
